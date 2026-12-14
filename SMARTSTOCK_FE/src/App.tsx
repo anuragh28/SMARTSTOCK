@@ -6,6 +6,12 @@ import LoginPage from './pages/LoginPage'
 import RegisterPage from './pages/RegisterPage'
 import ForgotPasswordPage from './pages/ForgotPasswordPage'
 import ResetPasswordPage from './pages/ResetPasswordPage'
+import DashboardPage from './pages/DashboardPage'
+import ProductsPage from './pages/ProductsPage'
+import InventoryPage from './pages/InventoryPage'
+import OrdersPage from './pages/OrdersPage'
+import PurchaseOrdersPage from './pages/PurchaseOrdersPage'
+import WarehousesPage from './pages/WarehousesPage'
 import UsersPage from './pages/UsersPage'
 import CustomersPage from './pages/CustomersPage'
 import SuppliersPage from './pages/SuppliersPage'
@@ -28,14 +34,20 @@ export default function App() {
               </ProtectedRoute>
             }
           >
+            <Route path="/dashboard" element={<DashboardPage />} />
+            <Route path="/products" element={<ProductsPage />} />
+            <Route path="/inventory" element={<InventoryPage />} />
+            <Route path="/orders" element={<OrdersPage />} />
+            <Route path="/purchase-orders" element={<PurchaseOrdersPage />} />
+            <Route path="/warehouses" element={<WarehousesPage />} />
             <Route path="/users" element={<UsersPage />} />
             <Route path="/customers" element={<CustomersPage />} />
             <Route path="/suppliers" element={<SuppliersPage />} />
             <Route path="/reports" element={<ReportsPage />} />
           </Route>
 
-          <Route path="/" element={<Navigate to="/reports" replace />} />
-          <Route path="*" element={<Navigate to="/reports" replace />} />
+          <Route path="/" element={<Navigate to="/dashboard" replace />} />
+          <Route path="*" element={<Navigate to="/dashboard" replace />} />
         </Routes>
       </AuthProvider>
     </BrowserRouter>

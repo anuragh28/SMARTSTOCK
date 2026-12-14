@@ -24,7 +24,11 @@ The backend base URL defaults to `http://localhost:8080`. Override it with a
 VITE_API_URL=http://localhost:8080
 ```
 
-## Auth integration
+## Screens
+
+All dashboard screens are protected: they require a valid JWT and redirect to
+`/login` when the session is missing or expired. Data is static UI until the
+matching module API is built.
 
 | Screen | Route | Status |
 |---|---|---|
@@ -32,6 +36,12 @@ VITE_API_URL=http://localhost:8080
 | Register | `/register` | Wired to `POST /api/auth/register` |
 | Forgot password | `/forgot-password` | UI preview (API is Phase 2) |
 | OTP reset | `/reset-password` | UI preview (API is Phase 2) |
+| Dashboard | `/dashboard` | Static UI, guarded — default landing page |
+| Products | `/products` | Static UI, guarded |
+| Inventory | `/inventory` | Static UI, guarded |
+| Orders | `/orders` | Static UI, guarded |
+| Purchase Orders | `/purchase-orders` | Static UI, guarded |
+| Warehouses | `/warehouses` | Static UI, guarded |
 | Team Management | `/users` | Static UI, guarded |
 | Customers | `/customers` | Static UI, guarded |
 | Suppliers | `/suppliers` | Static UI, guarded |

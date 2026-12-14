@@ -19,7 +19,7 @@ export default function RegisterPage() {
 
   useEffect(() => {
     if (user) {
-      navigate('/reports', { replace: true })
+      navigate('/dashboard', { replace: true })
     }
   }, [user, navigate])
 

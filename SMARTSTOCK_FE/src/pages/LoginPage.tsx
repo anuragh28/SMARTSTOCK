@@ -16,11 +16,11 @@ export default function LoginPage() {
   const [submitting, setSubmitting] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
-  const from = (location.state as { from?: string } | null)?.from ?? '/reports'
+  const from = (location.state as { from?: string } | null)?.from ?? '/dashboard'
 
   useEffect(() => {
     if (user) {
-      navigate('/reports', { replace: true })
+      navigate('/dashboard', { replace: true })
     }
   }, [user, navigate])
 

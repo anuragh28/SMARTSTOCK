@@ -10,12 +10,12 @@ type NavItem = {
 }
 
 const MAIN_NAV: NavItem[] = [
-  { label: 'Dashboard', icon: 'lucide:layout-dashboard' },
-  { label: 'Products', icon: 'lucide:shopping-bag' },
-  { label: 'Inventory', icon: 'lucide:box' },
-  { label: 'Orders', icon: 'lucide:shopping-cart' },
-  { label: 'Purchase Orders', icon: 'lucide:truck' },
-  { label: 'Warehouses', icon: 'lucide:warehouse' },
+  { label: 'Dashboard', icon: 'lucide:layout-dashboard', to: '/dashboard' },
+  { label: 'Products', icon: 'lucide:shopping-bag', to: '/products' },
+  { label: 'Inventory', icon: 'lucide:box', to: '/inventory' },
+  { label: 'Orders', icon: 'lucide:shopping-cart', to: '/orders' },
+  { label: 'Purchase Orders', icon: 'lucide:truck', to: '/purchase-orders' },
+  { label: 'Warehouses', icon: 'lucide:warehouse', to: '/warehouses' },
   { label: 'Customers', icon: 'lucide:users', to: '/customers' },
   { label: 'Suppliers', icon: 'lucide:building-2', to: '/suppliers' },
   { label: 'Reports', icon: 'lucide:bar-chart-3', to: '/reports' },
@@ -27,6 +27,12 @@ const ADMIN_NAV: NavItem[] = [
 ]
 
 const PAGE_META: Record<string, { title: string; subtitle: string }> = {
+  '/dashboard': { title: 'Dashboard', subtitle: 'Real-time overview of your business' },
+  '/products': { title: 'Products', subtitle: 'Product catalog, pricing and availability' },
+  '/inventory': { title: 'Inventory', subtitle: 'Stock levels and movement history' },
+  '/orders': { title: 'Orders', subtitle: 'Sales orders and fulfillment status' },
+  '/purchase-orders': { title: 'Purchase Orders', subtitle: 'Procurement pipeline and receiving' },
+  '/warehouses': { title: 'Warehouses', subtitle: 'Locations, capacity and stock transfers' },
   '/users': { title: 'Team Management', subtitle: 'System · User Administration' },
   '/customers': { title: 'Customer Database', subtitle: 'Manage enterprise relationships and CRM data' },
   '/suppliers': { title: 'Suppliers Management', subtitle: 'Manage vendors, contracts and procurement' },
